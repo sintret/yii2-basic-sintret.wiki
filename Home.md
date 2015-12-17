@@ -23,3 +23,5 @@ Go to your config folder and then edit db.php, like this following image
         'Log-Upload', 'Setting', 'Notification', 'User','Chat','Role','Test'
     ];</pre></div>
 
+![add role access hardcore in Role.php](http://sintret.com/git/role-edit.png)
+
