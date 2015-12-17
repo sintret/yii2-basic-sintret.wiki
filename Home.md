@@ -25,3 +25,8 @@ Go to your config folder and then edit db.php, like this following image
 
 ![add role access hardcore in Role.php](http://sintret.com/git/role-edit.png)
 
+<p>And then go to menu Access Role and defined it, like this following image below</p>
+
+![Menu Roles to access page](http://sintret.com/git/roles.png)
+
+
