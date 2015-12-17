@@ -7,6 +7,9 @@ template for yii2 basic
 <div class="highlight highlight-source-shell"><pre>composer create-project -s dev sintret/yii2-basic-sintret your-folder-directory-name</pre></div>
 
 <h2><a id="user-content-installing-with-orion-cli" class="anchor" href="#installing-with-orion-cli" aria-hidden="true"><span class="octicon octicon-link"></span></a>Migrations</h2>
+Go to your config folder and then edit db.php, like this following image
+
+![Setting database first before migration command](http://sintret.com/git/setting-db.png)
 ![Migration via console](http://sintret.com/git/migration.png)
 <div class="highlight highlight-source-shell"><pre>yii migrate</pre></div>
 
